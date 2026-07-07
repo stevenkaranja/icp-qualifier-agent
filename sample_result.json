@@ -1,0 +1,13 @@
+{
+  "match_score": 88,
+  "tier": "Strong Fit",
+  "industry_detected": "FinTech / B2B SaaS (accounting software)",
+  "signals_found": [
+    "Raised a $2.1M seed round in early 2026",
+    "Actively hiring for Account Executive and RevOps Manager roles",
+    "Explicitly integrates with HubSpot and Salesforce",
+    "B2B customer base (SME businesses)",
+    "Operating in and expanding across East Africa (Kenya, Uganda, Tanzania)"
+  ],
+  "reasoning": "Ledgerly hits every ICP signal: recent seed funding, active GTM hiring, named CRM integrations, a clear B2B SME customer base, and East African market focus. Industry (fintech/B2B SaaS) is a direct ICP match."
+}
